@@ -1,0 +1,460 @@
+/* careers section */
+ .careers-hero{
+    position:relative;
+    padding:0 5%;
+    min-height:771px;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,.65),
+        rgba(0,0,0,.55)
+    ),
+    url("/images/career-hero.png");
+
+    
+    background-position:center;
+    background-repeat:no-repeat;
+
+    display:flex;
+    align-items:center;
+ 
+}
+
+.hero-overlay{
+    display:none;
+}
+
+.hero-content{
+    max-width:550px;
+    color:#fff;
+}
+
+.hero-tag{
+    color:#c6a25a;
+
+    font-size:14px;
+
+    letter-spacing:3px;
+
+    font-weight:600;
+}
+
+.hero-content h1{
+    font-size:90px;
+
+    line-height:.95;
+
+    margin:20px 0;
+
+    font-family:Georgia,serif;
+
+    font-weight:500;
+}
+
+.hero-content h1 span{
+    color:#c6a25a;
+
+    font-style:italic;
+}
+
+.hero-content p{
+    max-width:500px;
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    color:#eee;
+
+    margin-bottom:35px;
+}
+
+.hero-btn{
+    display:inline-block;
+
+    background:#7d1021;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    padding:18px 38px;
+
+    letter-spacing:2px;
+
+    font-size:13px;
+
+    transition:.3s;
+}
+
+.hero-btn:hover{
+    background:#5d0b18;
+}
+
+.culture-section{
+    padding:100px 8%;
+    background:#fff;
+    text-align:center;
+}
+
+.section-heading span{
+    color:#c6a25a;
+    font-size:13px;
+    letter-spacing:3px;
+    font-weight:600;
+}
+
+.section-heading h2{
+    margin-top:15px;
+    font-size:52px;
+    line-height:1.2;
+    color:#111;
+    font-family:Georgia,serif;
+}
+
+.culture-grid{
+    margin-top:60px;
+
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+
+     
+}
+
+.culture-card{
+   
+
+    position:relative;
+    padding:20px 30px;
+    text-align:center;
+
+    transition:.4s;
+}
+
+ .culture-card:not(:last-child)::after{
+    content:"";
+
+    position:absolute;
+    right:0;
+    top:15px;
+
+    width:1px;
+    height:95px;
+
+    background:#e4d4b5;
+}
+
+.culture-card:hover{
+    transform:translateY(-8px);
+}
+
+.culture-card img{
+    width:55px;
+    height:55px;
+    object-fit:contain;
+    margin-bottom:20px;
+}
+
+.culture-card h3{
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.culture-card p{
+    font-size:14px;
+    line-height:1.8;
+    color:#666;
+}
+
+
+/* =========================
+   CURRENT OPENINGS
+========================= */
+
+.openings-section{
+    display:grid;
+    grid-template-columns:28% 72%;
+
+    background:#f8f5f0;
+}
+
+.openings-left{
+    padding:50px;
+    background:#f8f5f0;
+}
+
+.openings-left .section-tag{
+    color:#b58b3e;
+    font-size:13px;
+    letter-spacing:2px;
+    font-weight:600;
+}
+
+.openings-left h2{
+    font-size:56px;
+    line-height:1.1;
+    margin:15px 0 25px;
+
+    font-family:Georgia,serif;
+    color:#111;
+}
+
+.openings-left p{
+    color:#666;
+    line-height:1.9;
+    font-size:15px;
+
+    margin-bottom:30px;
+}
+
+.career-btn{
+    display:inline-block;
+
+    background:#7d1021;
+    color:#fff;
+
+    text-decoration:none;
+
+    padding:15px 28px;
+
+    font-size:12px;
+    letter-spacing:2px;
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.career-btn:hover{
+    background:#5d0b18;
+}
+
+/* RIGHT SIDE */
+
+.openings-right{
+    display:grid;
+    grid-template-columns:1fr 500px;
+
+    background:#f8f5f0;
+}
+
+.jobs-list{
+    padding:22px;
+    background:#f8f5f0;
+}
+
+.job-card{
+    background:#fff;
+
+    border:1px solid #e7ddd0;
+
+    padding:18px 22px;
+
+    margin-bottom:12px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    transition:.3s;
+}
+
+.job-card:hover{
+    transform:translateX(6px);
+}
+
+.job-card h4{
+    font-size:16px;
+    margin-bottom:6px;
+    color:#111;
+}
+
+.job-card p{
+    font-size:12px;
+    color:#777;
+}
+
+.job-card span{
+    color:#b58b3e;
+    font-size:24px;
+}
+
+/* IMAGE */
+
+.opening-image{
+    overflow:hidden;
+}
+
+.opening-image img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+    display:block;
+}
+
+
+/* CTA SECTION */
+/* =========================
+   RESUME SECTION
+========================= */
+
+ 
+.career-cta{
+
+    background:linear-gradient(
+        135deg,
+        #7a0d1f,
+        #5d0b18
+    );
+
+    padding:100px 8%;
+
+    text-align:center;
+
+    color:#fff;
+}
+
+.cta-tag{
+    color:#d4b06d;
+
+    letter-spacing:3px;
+
+    font-size:13px;
+
+    font-weight:600;
+}
+
+.career-cta h2{
+
+    font-size:56px;
+
+    line-height:1.2;
+
+    margin:20px 0;
+
+    font-family:Georgia,serif;
+}
+
+.career-cta p{
+
+    max-width:700px;
+
+    margin:0 auto 35px;
+
+    color:#eee;
+
+    line-height:1.8;
+}
+
+.cta-buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+.cta-btn{
+
+    background:#d4b06d;
+
+    color:#111;
+
+    text-decoration:none;
+
+    padding:16px 35px;
+
+    font-size:13px;
+
+    letter-spacing:2px;
+
+    font-weight:600;
+}
+
+.cta-btn-outline{
+
+    border:1px solid rgba(255,255,255,.4);
+
+    color:#fff;
+
+    text-decoration:none;
+
+    padding:16px 35px;
+
+    font-size:13px;
+
+    letter-spacing:2px;
+}
+ 
+ 
+ 
+
+ 
+ 
+
+/* our values career section */
+.values-section{
+    padding:10px 5%;
+    background:#fff;
+}
+
+.values-section .section-heading{
+    text-align:center;
+    margin-bottom:60px;
+}
+
+.values-section .section-heading span{
+    color:#b58b3e;
+    letter-spacing:2px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.values-section .section-heading h2{
+    font-size:52px;
+    margin-top:15px;
+    font-family:Georgia,serif;
+}
+
+.values-grid{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:25px;
+}
+
+.value-card{
+    padding:35px 25px;
+
+    border:1px solid #e8dfd1;
+
+    text-align:center;
+
+    transition:.3s;
+}
+
+.value-card:hover{
+    transform:translateY(-8px);
+}
+
+.value-card img{
+    width:60px;
+    height:60px;
+
+    object-fit:contain;
+
+    margin-bottom:20px;
+}
+
+.value-card h3{
+    margin-bottom:15px;
+    font-size:20px;
+}
+
+.value-card p{
+    color:#666;
+    line-height:1.8;
+    font-size:14px;
+}

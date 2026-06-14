@@ -1,0 +1,279 @@
+/* philosophy section */
+/* HERO */
+
+.philosophy-hero{
+    background:#3f000d;
+    min-height:700px;
+
+    display:grid;
+    grid-template-columns:45% 55%;
+
+    align-items:center;
+
+    overflow:hidden;
+
+    position:relative;
+}
+
+.hero-left{
+    padding:80px;
+    color:#fff;
+    position:relative;
+    z-index:2;
+}
+
+.hero-left span{
+    color:#c89d56;
+    font-size:14px;
+    letter-spacing:4px;
+    text-transform:uppercase;
+}
+
+.hero-left h1{
+    font-size:82px;
+    line-height:1;
+    margin:25px 0;
+    font-family:Georgia,serif;
+    font-weight:400;
+}
+
+.hero-left em{
+    color:#c89d56;
+    font-style:italic;
+}
+
+.hero-left p{
+    max-width:500px;
+    color:#f1e8e8;
+    line-height:1.9;
+    font-size:18px;
+}
+
+.hero-right{
+    height:100%;
+    position:relative;
+}
+
+.hero-right img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+
+    border-radius:
+    220px 0 0 220px;
+}
+
+.philosophy-block{
+
+    display:grid;
+
+    grid-template-columns:
+    280px
+    80px
+    380px
+    1fr;
+
+    gap:40px;
+
+    align-items:center;
+
+    padding:30px 2%;
+
+    background:#f8f5f0;
+
+    border-bottom:1px solid #e7ddd0;
+}
+
+/* IMAGE */
+
+.block-image img{
+
+    width:100%;
+
+    height:190px;
+
+    object-fit:cover;
+
+    border-radius:8px;
+
+    display:block;
+}
+
+/* NUMBER */
+
+.block-number{
+
+    font-size:68px;
+
+    line-height:1;
+
+    color:#c89d56;
+
+    font-family:Georgia,serif;
+}
+
+/* CONTENT */
+
+.block-text span{
+
+    color:#c89d56;
+
+    font-size:12px;
+
+    letter-spacing:2px;
+
+    font-weight:600;
+}
+
+.block-text h2{
+
+    font-size:32px;
+
+    line-height:1.1;
+
+    margin:10px 0 20px;
+
+    color:#221814;
+
+    font-weight:400;
+
+    font-family:Georgia,serif;
+}
+
+.block-text p{
+
+    color:#666;
+
+    font-size:15px;
+
+    line-height:1.9;
+}
+
+/* FEATURES */
+
+.block-features{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+}
+
+.feature{
+
+    text-align:center;
+
+    padding:0 25px;
+
+    border-left:1px solid #e4ddd2;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+}
+
+.feature:first-child{
+
+    border-left:none;
+}
+
+.feature i{
+
+    font-size:38px;
+
+    color:#c89d56;
+
+    margin-bottom:18px;
+}
+
+.feature h4{
+
+    color:#c89d56;
+
+    font-size:11px;
+
+    letter-spacing:1px;
+
+    line-height:1.6;
+
+    margin-bottom:10px;
+
+    text-transform:uppercase;
+}
+
+.feature p{
+
+    color:#666;
+
+    font-size:13px;
+
+    line-height:1.8;
+
+    max-width:120px;
+}
+
+/* TABLET */
+
+@media(max-width:1200px){
+
+.philosophy-block{
+
+    grid-template-columns:1fr;
+
+    gap:30px;
+}
+
+.block-features{
+
+    margin-top:10px;
+}
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.philosophy-block{
+
+    padding:40px 20px;
+}
+
+.block-number{
+
+    font-size:48px;
+}
+
+.block-text h2{
+
+    font-size:34px;
+}
+
+.block-features{
+
+    grid-template-columns:1fr;
+}
+
+.feature{
+
+    border-left:none;
+
+    border-top:1px solid #e4ddd2;
+
+    padding:20px 0;
+}
+
+.feature:first-child{
+
+    border-top:none;
+}
+}
+.reverse-block{
+
+    grid-template-columns:
+    80px
+    380px
+    1fr
+    280px;
+}
